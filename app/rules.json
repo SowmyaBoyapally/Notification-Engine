@@ -1,0 +1,11 @@
+{
+  "event_type_rules": {
+    "security_alert": {
+      "bypass_fatigue": true,
+      "min_score": 80
+    },
+    "promotion": {
+      "max_per_hour": 3
+    }
+  }
+}
