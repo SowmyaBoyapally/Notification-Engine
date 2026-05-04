@@ -1,8 +1,5 @@
 **Notification Prioritization Engine**
 
-Round 1 – AI-Native Solution Crafting Test
-Cyepro Solutions
-
 **Problem Summary**
 Users receive excessive notifications from multiple services (messages, reminders, promotions, alerts, etc.).
 Many are repetitive, poorly timed, or low-value.
